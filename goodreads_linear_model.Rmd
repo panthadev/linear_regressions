@@ -1,0 +1,30 @@
+---
+title: "goodreads_linear_model"
+output: html_document
+---
+
+```{r}
+library(jsonlite)
+library(readr)
+library(tidyverse)
+```
+
+#### Load Data
+
+```{r, eval=FALSE}
+# read line delimited json file
+df = stream_in(file("data/goodreads_books_data.json"))
+write.csv(df, "data/goodreads_books_data.csv")
+```
+
+### Simple Linear Regression
+
+```{r}
+goodreads_books_df = read.csv("data/goodreads_books_data.csv")
+slice(goodreads_books_df, 1:10)
+```
+
+```{r}
+
+
+```
